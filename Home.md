@@ -9,7 +9,7 @@
 - 五位成员姓名与最终分工名单：待定。
 - 项目范围：在线购物系统基线需求。
 - 当前评审期次：第 1 次；评审日期：2026-10-08。
-- 本次上传范围：仅组长的 `01_前端界面`；其余四位成员自行上传各自成果，当前仓库不包含后端。
+- 上传状态：组长前端及Sisyphu-s的05账号集成源码已公开；02、03、04尚缺，详见上传快照。
 
 ## 已上传成果
 
@@ -47,3 +47,5 @@
 - [商品发布与历史（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E5%8F%91%E5%B8%83%E4%B8%8E%E5%8E%86%E5%8F%B2)
 - [交易与冻结管理（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%86%BB%E7%BB%93%E7%AE%A1%E7%90%86)
 - [卖家账号与系统集成（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%8D%96%E5%AE%B6%E8%B4%A6%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90)
+
+- [仓库上传快照](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E4%BB%93%E5%BA%93%E4%B8%8A%E4%BC%A0%E5%BF%AB%E7%85%A7)
