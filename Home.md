@@ -8,7 +8,7 @@
 - 组长姓名：待定；仓库账号 LittleChenLiya。
 - 五位成员姓名与最终分工名单：待定。
 - 项目范围：在线购物系统基线需求。
-- 当前评审期次：待定。
+- 当前评审期次：第 1 次；评审日期：2026-10-08。
 - 本次上传范围：仅组长的 `01_前端界面`；其余四位成员自行上传各自成果，当前仓库不包含后端。
 
 ## 已上传成果
@@ -24,10 +24,26 @@
 
 ## 正式评审报告（最新放最下面）
 
-暂无正式报告。确认期次、日期、组号、姓名、迭代计划和个人真实完成情况后，新增第N次阶段性评审报告；第7次使用第7次项目验收报告，并在此按时间顺序追加链接。
+- [第1次阶段性评审报告（基本信息与进度待补）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E7%AC%AC1%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A)
 
 ## 尚待完成
 
-其他成员模块上传及系统集成、组员个人成果核实、完整需求/构建/部署/运行验收材料、PPT、测试录屏、正式评审报告、钉钉首次提交。评审后填写真实教师意见。
+其他成员模块上传与系统集成、组员个人成果核实、报告空白字段、构建部署和全流程验证证据、真实测试录屏、钉钉首次提交。第一次PPT和配套文档已准备，评审后填写真实教师意见。
 
 公开源码和 Wiki 无需登录浏览；没有向课程 Wiki 或钉钉群代发任何内容。
+
+## 第一次汇报配套材料
+
+- [需求规格说明书](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E9%9C%80%E6%B1%82%E8%A7%84%E6%A0%BC%E8%AF%B4%E6%98%8E%E4%B9%A6)
+- [总体迭代计划](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%80%BB%E4%BD%93%E8%BF%AD%E4%BB%A3%E8%AE%A1%E5%88%92)
+- [构建部署与接入说明](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%9E%84%E5%BB%BA%E9%83%A8%E7%BD%B2%E4%B8%8E%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
+- [测试用例与运行说明](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B%E4%B8%8E%E8%BF%90%E8%A1%8C%E8%AF%B4%E6%98%8E)
+- [第一次汇报交接清单](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%B1%87%E6%8A%A5%E4%BA%A4%E6%8E%A5%E6%B8%85%E5%8D%95)
+- [成果物-第一次汇报材料](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%B1%87%E6%8A%A5%E6%9D%90%E6%96%99)
+
+## 其他成员待填成果入口
+
+- [商品浏览与购买意向（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E6%B5%8F%E8%A7%88%E4%B8%8E%E8%B4%AD%E4%B9%B0%E6%84%8F%E5%90%91)
+- [商品发布与历史（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E5%8F%91%E5%B8%83%E4%B8%8E%E5%8E%86%E5%8F%B2)
+- [交易与冻结管理（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%86%BB%E7%BB%93%E7%AE%A1%E7%90%86)
+- [卖家账号与系统集成（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%8D%96%E5%AE%B6%E8%B4%A6%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90)
