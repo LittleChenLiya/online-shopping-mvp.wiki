@@ -5,7 +5,7 @@
 ## 基本情况
 
 - 项目组号：第十二组
-- 组长姓名：待定；仓库账号 LittleChenLiya。
+- 组长姓名：王暾；仓库账号 LittleChenLiya。
 - 五位成员姓名与最终分工名单：王暾，余昕越，黄杨轩，曾大君，谢相逸
 - 项目范围：在线购物系统基线需求。
 - 当前评审期次：第 1 次；评审日期：2026-10-08。
@@ -43,9 +43,9 @@
 
 ## 其他成员待填成果入口
 
-- [商品浏览与购买意向（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E6%B5%8F%E8%A7%88%E4%B8%8E%E8%B4%AD%E4%B9%B0%E6%84%8F%E5%90%91)
-- [商品发布与历史（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E5%8F%91%E5%B8%83%E4%B8%8E%E5%8E%86%E5%8F%B2)
-- [交易与冻结管理（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%86%BB%E7%BB%93%E7%AE%A1%E7%90%86)
-- [卖家账号与系统集成（等待本人上传和核验）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%8D%96%E5%AE%B6%E8%B4%A6%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90)
+- [商品浏览与购买意向](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E6%B5%8F%E8%A7%88%E4%B8%8E%E8%B4%AD%E4%B9%B0%E6%84%8F%E5%90%91)
+- [商品发布与历史）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E5%8F%91%E5%B8%83%E4%B8%8E%E5%8E%86%E5%8F%B2)
+- [交易与冻结管理](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%86%BB%E7%BB%93%E7%AE%A1%E7%90%86)
+- [卖家账号与系统集成](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%8D%96%E5%AE%B6%E8%B4%A6%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90)
 
 - [仓库上传快照](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E4%BB%93%E5%BA%93%E4%B8%8A%E4%BC%A0%E5%BF%AB%E7%85%A7)
