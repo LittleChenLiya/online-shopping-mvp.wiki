@@ -5,11 +5,11 @@
 ## 基本情况
 
 - 项目组号：第十二组
-- 组长姓名：王暾；仓库账号 LittleChenLiya。
-- 五位成员姓名与最终分工名单：王暾，余昕越，黄杨轩，曾大君，谢相逸
+- 组长：王暾（账号 wangtun773）；仓库由谢相逸创建并持有（账号 LittleChenLiya）。
+- 五位成员与模块分工：王暾（03 商品发布与历史）、余昕越（02 商品浏览与购买意向）、黄扬轩（04 交易与冻结管理）、曾大君（05 卖家账号与系统集成）、谢相逸（01 前端界面，仓库创建者）
 - 项目范围：在线购物系统基线需求。
 - 当前评审期次：第 1 次；评审日期：2026-10-08。
-- 上传状态：组长前端及Sisyphu-s的05账号集成源码已公开；02、03、04尚缺，详见上传快照。
+- 上传状态：五个模块源码均已在 `main` 公开（01、02、03、04、05），详见[仓库上传快照](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E4%BB%93%E5%BA%93%E4%B8%8A%E4%BC%A0%E5%BF%AB%E7%85%A7)。
 
 ## 已上传成果
 
@@ -24,7 +24,7 @@
 
 ## 正式评审报告（最新放最下面）
 
-- [第1次阶段性评审报告（基本信息与进度待补）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E7%AC%AC1%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A)
+- [第1次阶段性评审报告（总进度待小组核定）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E7%AC%AC1%E6%AC%A1%E9%98%B6%E6%AE%B5%E6%80%A7%E8%AF%84%E5%AE%A1%E6%8A%A5%E5%91%8A)
 
 ## 尚待完成
 
@@ -41,10 +41,10 @@
 - [第一次汇报交接清单](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%B1%87%E6%8A%A5%E4%BA%A4%E6%8E%A5%E6%B8%85%E5%8D%95)
 - [成果物-第一次汇报材料](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%B1%87%E6%8A%A5%E6%9D%90%E6%96%99)
 
-## 其他成员待填成果入口
+## 成员成果入口
 
 - [商品浏览与购买意向](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E6%B5%8F%E8%A7%88%E4%B8%8E%E8%B4%AD%E4%B9%B0%E6%84%8F%E5%90%91)
-- [商品发布与历史）](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E5%8F%91%E5%B8%83%E4%B8%8E%E5%8E%86%E5%8F%B2)
+- [商品发布与历史](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%95%86%E5%93%81%E5%8F%91%E5%B8%83%E4%B8%8E%E5%8E%86%E5%8F%B2)
 - [交易与冻结管理](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E4%BA%A4%E6%98%93%E4%B8%8E%E5%86%BB%E7%BB%93%E7%AE%A1%E7%90%86)
 - [卖家账号与系统集成](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/%E6%88%90%E6%9E%9C%E7%89%A9-%E5%8D%96%E5%AE%B6%E8%B4%A6%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90)
 
