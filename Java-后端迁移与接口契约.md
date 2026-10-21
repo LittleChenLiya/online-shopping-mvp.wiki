@@ -1,66 +1,59 @@
-# Java 后端迁移与前后端接口契约
+# Java 前后端接口契约 v0.2.0
 
-## 技术边界
+此页描述本地Java实际实现。前端负责人谢相逸；后端按buyer/product/trade/account包分工；庄云月维护跨层验收。全部使用UTF-8 JSON，前后端同源。成功HTTP 200，失败JSON为 `{"error":"原因"}`。
 
-第 1 阶段 Python 后端是已评审历史版本。后续后端主线迁移到 Java；建议 Java 17、Spring Boot、Maven。现有 HTML/CSS/JavaScript 前端继续保留，通过 REST API 调用 Java 服务。Java 迁移完成前，保留已评审 Python 快照，不把迁移计划写成完成状态。
+## 请求约定
 
-建议工程目录为 backend-java/，按 account、product、intent、trade 分包。Controller 处理 HTTP，Service 处理业务规则，DTO 定义请求和响应，持久化层沿用已确认的数据模型。数据库与依赖由小组统一确认。
+- POST必须为JSON对象，带 `Content-Type: application/json` 和 `X-Requested-With: ShopApp`；最多3MB，空体413。
+- 浏览器Origin存在时必须匹配当前服务；不启用CORS。登录Cookie为HttpOnly、SameSite=Strict、Path=/，有效8小时。
+- 文本不接受数字/数组/null强制转换；编号为JSON正整数，拒绝true、1.0和"1"。价格为元字符串，如"19.90"；响应price_cents为1990。
+- 商品状态active/frozen/sold，意向状态pending/selected/completed/closed；交易操作freeze/success/failure。
 
-## 六人分工
+## 接口清单与负责人
 
-| 成员 | 方向 | 工作范围 |
-|---|---|---|
-| 谢相逸 | 前端 | 维护 #shop/#buy/#products/#trades/#account 页面和交互；按接口契约发起请求 |
-| 余昕越 | Java 后端 | 商品公开查询、购买意向：GET /api/product、POST /api/intents |
-| 王暾 | Java 后端与接口协调 | 商品发布与管理列表：GET/POST /api/products；协调接口冻结与 PR 审查 |
-| 黄扬轩 | Java 后端 | 交易、意向与商品状态：GET /api/trades、POST /api/trade；对照现有代码确认 action 和状态转换 |
-| 曾大君 | Java 后端与集成 | 账号与会话接口、Spring Boot 入口、Maven 构建、模块集成 |
-| 庄云月（Ricee1129） | 系统测试与跨层验收 | 维护 06_系统测试、test_acceptance.py、run_tests.py；把验收场景对齐 Java API，补充接口/浏览器流程回归证据并报告缺陷 |
-
-所有成员按前后端接口协作：后端负责人实现并测试接口，谢相逸按契约接入页面，庄云月负责跨层验收和回归记录。庄云月已有的 Python 测试脚本可作为第一阶段验收用例来源；Java 阶段需据此补齐适配新服务的测试，不能仅保留无法运行的旧测试。实际贡献以仓库 PR 和可运行成果为准。
-
-## 通用约定
-
-- 请求和响应使用 JSON；错误响应使用 { "error": "原因" } 并返回合适错误码。
-- POST 使用 Content-Type: application/json。登录用 HttpOnly Cookie；前端同源请求携带 Cookie。
-- 金额以整数分传输和保存；输入价格按元字符串校验后转换。
-- 编号为正整数。公开接口不返回买家姓名或联系方式。
-- 未登录访问卖家管理接口返回 401；输入不合法返回 400；资源不存在返回 404；业务状态冲突返回 409。
-- 购买意向仅记录线下联系意愿，不代表在线付款或交付。
-
-## API 清单
-
-| 方法与路径 | 登录 | 请求字段 | 响应要点 |
+| 接口 | 负责人 | 请求 | 成功响应 |
 |---|---|---|---|
-| GET /api/product | 否 | 无 | product：商品对象或 null；公开在售/冻结商品 |
-| POST /api/intents | 否 | product_id、buyer_name、contact、note | id、message |
-| GET /api/account | 否 | 无 | logged_in、username |
-| POST /api/login | 否 | username、password | message；设置 HttpOnly Cookie |
-| POST /api/logout | 否 | 空对象 | message；清除会话 Cookie |
-| POST /api/password | 是 | old_password、new_password | message；改密后清旧会话 |
-| GET /api/products | 是 | 无 | products 数组 |
-| POST /api/products | 是 | name、description、price、image | id、message |
-| GET /api/trades | 是 | 无 | product、intents、events |
-| POST /api/trade | 是 | product_id、action；冻结操作另需 intent_id | message |
+| GET /api/product | 余昕越 | 无 | product为对象或null；仅id/name/description/image/price_cents/status/created_at |
+| POST /api/intents | 余昕越 | product_id、buyer_name、contact、note（可省略） | id、message |
+| GET /api/products | 王暾 | 卖家Cookie | products数组；含selected_intent_id、sold_at；id降序 |
+| POST /api/products | 王暾 | 卖家Cookie；name、description、price、image | id、message |
+| GET /api/trades | 黄扬轩 | 卖家Cookie | product当前商品或null；intents意向数组、events过程数组，id降序 |
+| POST /api/trade | 黄扬轩 | 卖家Cookie；product_id、action；freeze另需intent_id | message |
+| GET /api/account | 曾大君 | Cookie可选 | logged_in布尔值、username（seller） |
+| POST /api/login | 曾大君 | username、password | message；响应Set-Cookie |
+| POST /api/logout | 曾大君 | 空对象 | message；清除当前会话Cookie |
+| POST /api/password | 曾大君 | 卖家Cookie；old_password、new_password | message；清除全部会话及当前Cookie |
 
-action 的合法值、商品状态转换和异常边界由黄扬轩对照现有代码/需求列出，经前后端确认后冻结。本页不预设未核实的交易动作名称。
+intents每项包含id/product_id/buyer_name/contact/note/status/created_at/product_name。events包含id/product_id/intent_id/action/created_at/product_name/buyer_name。买家公开接口不会返回这些数组。
 
-## 迁移和验收
+## 错误和边界
 
-1. 保留第一阶段 Python 实现快照，整理业务行为、字段校验、状态转换和现有测试。
-2. 前后端共同确认 API 字段、错误码、Cookie、交易 action，并维护接口说明。
-3. 建立 Maven 工程并统一错误处理；按模块迁移 Java 业务代码，分别提交 PR。
-4. 每个 PR 附模块测试结果；以原行为为基准核对，不能只改文件扩展名。
-5. 联调买家查询/提交意向、卖家登录/发布商品、查看意向、冻结/恢复/成交流程。
-6. 通过 mvn clean test package，补齐部署说明和真实运行证据后，才将 Java 标为当前验收版本。
+| 错误码 | 情况 |
+|---|---|
+| 400 | 非法JSON/非对象、字段类型或长度错误、无效金额/图片/电话/操作、原密码错误 |
+| 401 | 未登录/过期/伪造会话、用户名或密码错误 |
+| 403 | 缺少安全标识，或Origin不匹配 |
+| 404 | 不存在的页面/API，交易目标商品不存在 |
+| 409 | 未售商品冲突、商品不可接收意向、同电话重复意向、非法交易状态/意向选择 |
+| 413 | 请求为空或超过3MB |
+| 415 | POST不使用application/json |
 
-### 完成检查表
+名称1～80、描述1～2000、姓名1～40、备注0～300个Unicode字符。电话输入6～30字符，去空格/括号/横线后为可选单个前导+及6～20位数字。密码按原值校验（不去首尾空白），新密码8～128字符且不能与旧密码相同。
 
-- [ ] 后端功能由 Java 提供，不依赖 Python 启动。
-- [ ] Maven 可在干净环境构建，JDK/Maven 版本和步骤已说明。
-- [ ] API 参数校验、错误码、响应字段和会话行为符合契约。
-- [ ] 自动测试覆盖正常流程、输入错误、未登录、资源不存在和非法状态转换。
-- [ ] 浏览器端主流程联调通过并有真实运行证据。
-- [ ] README、Wiki、成员成果链接与实际代码及 PR 一致。
+图片为PNG/JPEG/WebP Data URL；原始字节最多2MB；Base64与文件头必须匹配MIME。校验不是完整图片解码。金额0.01～9999999.99元，最多两位小数。
 
-参考：[课程系统验收标准](https://github.com/sebestp/coursewise/wiki/系统验收标准) · [现有前端接口约定](https://github.com/LittleChenLiya/online-shopping-mvp/wiki/前端接口与集成约定)。
+## 原子状态转换
+
+| 当前状态 | 操作 | 结果 |
+|---|---|---|
+| 无未售商品 | 发布 | active；同时最多一件active或frozen |
+| active | freeze，选择同商品pending意向 | 商品frozen，意向selected，保存selected_intent_id，记录freeze事件 |
+| frozen | failure | 商品active，清空selected_intent_id，所选意向pending，记录failure事件 |
+| frozen | success | 商品sold并记sold_at，选中意向completed，其余closed，记录success事件 |
+
+状态修改在SQLite BEGIN IMMEDIATE事务内，拒绝操作不产生部分写入。卖家业务写操作在同一事务重新检查会话，避免改密后旧会话穿透。
+
+第一阶段接口路径与前端字段延续；本次额外收紧电话加号位置，拒绝原版可能放过的`138+00138000`或多个`+`。
+
+
+[实现提交](https://github.com/LittleChenLiya/online-shopping-mvp/commit/f5d9a72312b3e9ca889680474607cda1096d8e58) · [真实验收记录](https://github.com/LittleChenLiya/online-shopping-mvp/tree/main/06_%E7%B3%BB%E7%BB%9F%E6%B5%8B%E8%AF%95/results-java)。
