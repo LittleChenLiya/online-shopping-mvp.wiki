@@ -14,6 +14,8 @@
 | 部署 | 挑战 A 独立启动脚本与数据文件 | [启动脚本](https://github.com/LittleChenLiya/online-shopping-mvp/blob/98b88726268b2efe82584e013addf5e197244d90/scripts/start-challenge-a.ps1)、[使用说明](https://github.com/LittleChenLiya/online-shopping-mvp/blob/98b88726268b2efe82584e013addf5e197244d90/README.md) |
 | 运行 | 挑战 A 专项自动化、完整浏览器证据、录屏 | 专项 10/10 通过，覆盖接口和商品详情页；完整演示录屏待补 |
 
+**第 12 组个性化开发 · 购买数量**。老师在挑战 A.1 要求商品具有库存数量，库存为 0 时自动下架。小组在此基础上增加了「购买数量」字段，让登录客户能在一条购买意向中选择购买多件，默认 1 件，上限为当前可用库存。提交意向时不占库存，卖家开始交易时按所选数量预留。相关行为已通过 A04–A06 本地验证。 [课程需求](https://github.com/sebestp/coursewise/wiki/课程需求)
+
 ## 专项检查结果
 
 以下结果来自本次本地复测。A03 通过接口发布测试商品，再用 Edge 检查详情页渲染与图片切换。
